@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">CSE 225 CA1 Android</string>
+    <string name="title_activity_home_screen">HomeScreen</string>
+</resources>
